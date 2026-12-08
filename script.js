@@ -51,9 +51,9 @@ document.addEventListener("DOMContentLoaded", function() {
           </div>
           <div class="contact-info">
             <div class="org-name">АНО «Межрегиональный антикоррупционный центр»</div>
-            <p style="font-size:0.9rem; opacity:0.75; margin:0 0 0.75rem;">350049, г. Краснодар, ул. им. Котовского, д. 115, кв. 29</p>
+            <p style="font-size:0.9rem; opacity:0.75; margin:0 0 0.75rem;">г. Краснодар</p>
             <p><a href="tel:+79282550311">+7 (928) 255-03-11</a></p>
-            <p><a href="mailto:info@anomaz.ru">info@anomaz.ru</a></p>
+            <p><a href="mailto:!!!!!!!!!!z.ru">i!!!!!!!!.ru</a></p>
           </div>
           <div class="copyright">© 2026 АНО «Межрегиональный антикоррупционный центр». Все права защищены.</div>
         </div>
