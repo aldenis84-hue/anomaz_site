@@ -15,9 +15,8 @@ document.addEventListener("DOMContentLoaded", function() {
         <div class="site-title">АНО «Межрегиональный антикоррупционный центр»</div>
         <div class="site-subtitle">Помощь • Контроль • Взаимодействие</div>
         <div class="header-slogan">
-          <span>Беда участника центра — наша проблема.</span>
-          <span>Если проблему можно решить —</span>
-          <span>мы найдем способ.</span>
+          <span>Если вашу проблему можно решить —</span>
+          <span>мы найдём способ.</span>
         </div>
       </header>
 
