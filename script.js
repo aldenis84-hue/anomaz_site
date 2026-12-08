@@ -1,4 +1,13 @@
 document.addEventListener("DOMContentLoaded", function() {
+    
+    // 0. Вставляем плашку "Сайт в разработке" в самое начало страницы
+    const devBanner = `
+      <div style="background: #D4AF37; color: #071D38; text-align: center; padding: 10px; font-weight: bold; font-family: Arial, sans-serif; font-size: 14px; position: relative; z-index: 9999;">
+        🚧 Сайт находится в стадии разработки и наполнения. Приносим извинения за возможные неудобства! 🚧
+      </div>
+    `;
+    document.body.insertAdjacentHTML('afterbegin', devBanner);
+
     // 1. Вставляем шапку, меню и кнопки
     const headerHTML = `
       <header class="site-header">
@@ -43,9 +52,9 @@ document.addEventListener("DOMContentLoaded", function() {
           </div>
           <div class="contact-info">
             <div class="org-name">АНО «Межрегиональный антикоррупционный центр»</div>
-            <p style="font-size:0.9rem; opacity:0.75; margin:0 0 0.75rem;">Автономная некоммерческая организация «Межрегиональный антикоррупционный центр». Краснодар.</p>
+            <p style="font-size:0.9rem; opacity:0.75; margin:0 0 0.75rem;">350049, г. Краснодар, ул. им. Котовского, д. 115, кв. 29</p>
+            <p><a href="tel:+79282550311">+7 (928) 255-03-11</a></p>
             <p><a href="mailto:info@anomaz.ru">info@anomaz.ru</a></p>
-            <p><a href="tel:+70000000000">+7 (000) 000-00-00</a></p>
           </div>
           <div class="copyright">© 2026 АНО «Межрегиональный антикоррупционный центр». Все права защищены.</div>
         </div>
