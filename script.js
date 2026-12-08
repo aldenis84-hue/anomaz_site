@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function() {
     // 1. Вставляем шапку, меню и кнопки
     const headerHTML = `
       <header class="site-header">
-        <img src="logo.png" alt="Логотип АНО «Межрегиональный антикоррупционный центр»">
+        <img src="logo1.png" alt="Логотип АНО «Межрегиональный антикоррупционный центр»">
         <div class="site-title">АНО «Межрегиональный антикоррупционный центр»</div>
         <div class="site-subtitle">Помощь • Контроль • Взаимодействие</div>
         <div class="header-slogan">
