@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Подать обращение — АНО «Межрегиональный антикоррупционный центр»</title>
   <link rel="stylesheet" href="style.css">
-  <script src="https://smartcaptcha.yandexcloud.net/captcha.js" defer></script>
 </head>
 <body>
   <div id="header-container"></div>
@@ -39,9 +38,9 @@
       <h2 class="section-title">Подать обращение (жалобу)</h2>
       <p class="section-subtitle">Поля со звёздочкой (*) обязательны. Вы можете прикрепить сканы или фото документов.</p>
       <div class="form-box">
-        <form action="https://formsubmit.co/ВАША_ПОЧТА@anomaz.ru" method="POST" enctype="multipart/form-data" id="mainForm">
+        <form action="https://formsubmit.co/info@anomaz.ru" method="POST" enctype="multipart/form-data" id="mainForm">
           <input type="hidden" name="_subject" id="email_subject" value="Новое обращение с сайта anomaz.ru">
-          <input type="hidden" name="_captcha" value="false"> 
+          <input type="hidden" name="_captcha" value="true"> 
           <input type="hidden" name="_next" value="https://anomaz.ru/thanks.html">
           <input type="hidden" name="Номер_обращения" id="ref_number_field">
           
@@ -70,10 +69,6 @@
               <input id="file-upload3" type="file" name="Файлы" multiple accept=".jpg,.jpeg,.png,.pdf,.doc,.docx">
               <div id="file-name-display3" class="file-name-display"></div>
             </div>
-          </div>
-
-          <div class="form-group">
-            <div id="captcha-container" class="smart-captcha" data-sitekey="ВАШ_CLIENT_KEY_ЯНДЕКС"></div>
           </div>
 
           <label class="checkbox-group"><input type="checkbox" required><span>Я согласен(на) на обработку персональных данных в соответствии с <a href="politika.html">Политикой конфиденциальности</a>.</span></label>
