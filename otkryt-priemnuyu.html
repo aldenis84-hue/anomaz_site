@@ -76,10 +76,10 @@
       <h2 class="section-title">Анкета для открытия приёмной</h2>
       <p class="section-subtitle">Пожалуйста, заполните все обязательные поля. Информация будет проверена отделом безопасности.</p>
       <div class="form-box">
-        <form action="https://formsubmit.co/info@anomaz.ru" method="POST" enctype="multipart/form-data">
-          <input type="hidden" name="_subject" value="Заявка на открытие приёмной — сайт anomaz.ru">
-          <input type="hidden" name="_captcha" value="true"> 
-          <input type="hidden" name="_next" value="https://anomaz.ru/thanks.html">
+        <form action="send.php" method="POST" enctype="multipart/form-data">
+          
+          <input type="text" name="website" style="display:none !important" tabindex="-1" autocomplete="off">
+          
           <div class="form-row">
             <div class="form-group"><label>ФИО *</label><input type="text" name="ФИО" required placeholder="Иванов Иван Иванович"></div>
             <div class="form-group"><label>Паспортные данные *</label><input type="text" name="Паспортные_данные" required placeholder="00 00 000000, выдан..."></div>

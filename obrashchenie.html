@@ -38,11 +38,11 @@
       <h2 class="section-title">Подать обращение (жалобу)</h2>
       <p class="section-subtitle">Поля со звёздочкой (*) обязательны. Вы можете прикрепить сканы или фото документов.</p>
       <div class="form-box">
-        <form action="https://formsubmit.co/info@anomaz.ru" method="POST" enctype="multipart/form-data" id="mainForm">
-          <input type="hidden" name="_subject" id="email_subject" value="Новое обращение с сайта anomaz.ru">
-          <input type="hidden" name="_captcha" value="true"> 
-          <input type="hidden" name="_next" value="https://anomaz.ru/thanks.html">
-          <input type="hidden" name="Номер_обращения" id="ref_number_field">
+        <!-- Изменено action на send.php и добавлена защита -->
+        <form action="send.php" method="POST" enctype="multipart/form-data" id="mainForm">
+          
+          <!-- Скрытое поле-ловушка для ботов -->
+          <input type="text" name="website" style="display:none !important" tabindex="-1" autocomplete="off">
           
           <div class="form-group">
             <label>Направление обращения *</label>
@@ -90,18 +90,7 @@
   <div id="footer-container"></div>
   <script src="script.js"></script>
   <script>
-    // Логика для формы обращения
-    function generateRefNumber() {
-      const now = new Date(); return `MAZ-${now.getFullYear()}${String(now.getMonth()+1).padStart(2,'0')}${String(now.getDate()).padStart(2,'0')}-${String(now.getHours()).padStart(2,'0')}${String(now.getMinutes()).padStart(2,'0')}${String(now.getSeconds()).padStart(2,'0')}`;
-    }
-    document.addEventListener('DOMContentLoaded', function() {
-      const ref = generateRefNumber(); document.getElementById('ref_number_field').value = ref; localStorage.setItem('last_ref_number', ref);
-    });
-    document.getElementById('mainForm').addEventListener('submit', function() {
-      const dir = document.querySelector('select[name="Направление"]').value;
-      if (dir) document.getElementById('email_subject').value = 'Обращение [' + dir + '] — сайт anomaz.ru';
-    });
-
+    // Логика для формы обращения (сжатие фото)
     const fileInput = document.getElementById('file-upload3');
     const fileDisplay = document.getElementById('file-name-display3');
     fileInput.addEventListener('change', async function(e) {
